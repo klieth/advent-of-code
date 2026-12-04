@@ -1,15 +1,17 @@
 use std::env;
 use std::fs;
 
-fn parse(raw: &str) -> Vec<usize> {
+type Parsed = ();
+
+fn parse(raw: &str) -> Parsed {
     todo!()
 }
 
-fn part1(data: &[usize]) -> usize {
+fn part1(data: &Parsed) -> usize {
     todo!()
 }
 
-fn part2(data: &[usize]) -> usize {
+fn part2(data: &Parsed) -> usize {
     todo!()
 }
 

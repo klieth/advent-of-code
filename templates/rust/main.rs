@@ -21,6 +21,10 @@ fn main() {
 
     let data = parse(&raw);
 
-    println!("part 1: {:?}", part1(&data));
-    println!("part 2: {:?}", part2(&data));
+    let now = std::time::Instant::now();
+    let ans = part1(&data);
+    println!("part 1 {}ms: {:?}", now.elapsed().as_millis(), ans);
+    let now = std::time::Instant::now();
+    let ans = part2(&data);
+    println!("part 2 {}ms: {:?}", now.elapsed().as_millis(), ans);
 }

@@ -19,7 +19,9 @@ fn main() {
     let filename = env::args().nth(1).expect("no filename provided");
     let raw = fs::read_to_string(filename).expect("failed to read file");
 
+    let now = std::time::Instant::now();
     let data = parse(&raw);
+    println!("parsing data {}ms", now.elapsed().as_millis());
 
     let now = std::time::Instant::now();
     let ans = part1(&data);
